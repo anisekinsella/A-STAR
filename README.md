@@ -305,5 +305,5 @@ OUTPUT :
 <img width="626" height="372" alt="image" src="https://github.com/user-attachments/assets/e85cb900-8ad5-437c-8acb-01e5c691fc7d" />
 <img width="938" height="788" alt="image" src="https://github.com/user-attachments/assets/f0dd56f5-fdc8-4ed9-8e81-a6ff330659a2" />
 
-#RESULT:
+RESULT:
 The Python program to Implement A * Search algorithm for a Graph has been executed successfully.
